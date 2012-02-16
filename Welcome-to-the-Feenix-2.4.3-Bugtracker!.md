@@ -1,6 +1,3 @@
-<b><font size="5">Welcome to the Feenix 2.4.3 Bugtracker!</font></b>
-
-
 <b>Before reporting any issue:</b>
 
 <ul>
