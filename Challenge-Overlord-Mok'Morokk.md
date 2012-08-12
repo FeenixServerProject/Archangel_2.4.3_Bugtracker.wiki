@@ -1,0 +1,1 @@
+This Quest: Challenge Overlord Mok'Morokk is not working as intented,it has the vanilla requirement to kill Overlord Mok'Morokk and make him run off the village where it should only be the second and Overlord Mok'Morokk beeing an unkillable mob makes the quest impossible to complete.
