@@ -1,0 +1,1 @@
+I play on X1 experience. I ran deadmines with a few others who had x14 experience. I was getting the same amount of experience as them, while I should have been getting a lot less. Please fix so I don't over-level on my quests when I run stockade :(
