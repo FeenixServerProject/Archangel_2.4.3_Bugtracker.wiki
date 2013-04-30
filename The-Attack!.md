@@ -1,1 +1,0 @@
-This quest does not work. When it is accepted no action occurs (the little robot is supposed to go in the building and bring out "Lord Gregor Lescovar"). The conversation is automatically complete after half a minute of standing still, but we are not able to complete the assassination part of the quest because the 2 characters we are supposed to kill stay green.
