@@ -3,3 +3,5 @@ Its simply an white item saying its unique and that its bound when used. But you
 
 With regards
 Ivarss
+
+In game: Traily
