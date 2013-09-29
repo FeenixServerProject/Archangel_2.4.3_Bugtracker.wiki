@@ -12,4 +12,4 @@ What was the actual result vs. the expected result?: While charging anything, I 
 Can the error be repeated? If so, what are the steps?: Yes, use a warrior, target something in Outlands  and charge it.
 
 
-Please detail your character’s race, class, and items (optional): I’m an undead warrior, not that it would affect this issue
+Please detail your character’s race, class, and items (optional): I’m an undead warrior, Raggmunk, not that it would affect this issue
