@@ -1,0 +1,3 @@
+Having chosen this talent, upon logging out and coming back to the game, the points seems to be missing in the talent window and the talents now behave as though it is missing so I can't place the points further down the tree (counts as one less placed). However, the talent/ability is on my bars and in my spellbook for me to use! Is this a known issue and are there ways to get around the missing point in the tree?
+
+Thanks.
