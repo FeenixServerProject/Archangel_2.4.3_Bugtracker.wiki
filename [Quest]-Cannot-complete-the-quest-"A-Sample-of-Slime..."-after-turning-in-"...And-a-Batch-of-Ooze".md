@@ -8,6 +8,7 @@ I'd really like to complete that quest for Undercity reputation, otherwise I wou
 
 I wrote a ticket about it in-game, and was told to rename or delete my cache folder and see if the problem was still there; otherwise I should post it in the issue tracker. I tried the cache folder-thingy and it didn't change anything, so now I'm posting it here, hoping this is fixable.
 
+Thanks in advance.
 
 Emil
 
