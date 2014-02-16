@@ -1,0 +1,1 @@
+Quest won't work. Dropping and taking it again from the giver won't help.
