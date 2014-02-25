@@ -1,0 +1,1 @@
+Prophet Velen is missing in the Vault of Light
