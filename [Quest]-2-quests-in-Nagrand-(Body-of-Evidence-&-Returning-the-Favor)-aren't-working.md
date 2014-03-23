@@ -2,7 +2,7 @@ The two quests in Nagrand, [Body of Evidence] and [Returning the Favor]; both ob
 
 I've tried deleting my Cache and WDB folder a few times, and abandoning and re-taking the quests; but they still don't work.
 
-I'd like to be able to complete these quests. Partly because of the XP, maybe two quests here or there won't matter that much; but they do a little when you're leveling with 1x xp, and also I want the Mag'har reputation... And I want to do all quest chains in Nagrand because it's good fun. So it would be great if this could be fixed.
+I'd like to be able to complete these quests. Partly because of the XP, maybe two quests here or there won't matter that much; but they do a little when you're leveling with 1x xp, and also I want the Mag'har reputation... And I want to do all quest chains in Nagrand simply because it's good fun. So it would be great if this could be fixed.
 
 Emil
 
