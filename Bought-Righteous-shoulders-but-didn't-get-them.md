@@ -1,0 +1,1 @@
+I just bought Righteous shoulder for 20 VP for my level 70 paladin Djbaws, but i never got them, and you took my vote points... What should i do now?
