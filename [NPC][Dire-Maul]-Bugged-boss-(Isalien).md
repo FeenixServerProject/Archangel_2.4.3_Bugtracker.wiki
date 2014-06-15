@@ -1,0 +1,1 @@
+[Isalien](http://www.wowwiki.com/Isalien)  is friendly to alliance, but it should not be. It makes her unkillable , but it drops a nice libram for paladins. 
