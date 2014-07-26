@@ -1,0 +1,1 @@
+Combo points reset on target in the moment of her death, but they must save until I'll start reaching it on other target.
