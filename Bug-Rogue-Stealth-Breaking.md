@@ -1,0 +1,1 @@
+When spamming abilities from stealth it's can to brake without using ability
