@@ -1,0 +1,1 @@
+Buff +20% dmg when use next ability not dissapears if it uses not from stealth
