@@ -1,0 +1,1 @@
+To complete this quest I should talk to Apprentice Mirveda, but I cannot interact with her at all.
