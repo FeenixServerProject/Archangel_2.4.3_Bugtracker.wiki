@@ -1,0 +1,1 @@
+After spending much time building up my paladin (whose name is "Ihatebiggins") and much timeoff from the game I've forgotten both my information and the email attached to it. If any proof of ownership of the account is needed please let me know.
