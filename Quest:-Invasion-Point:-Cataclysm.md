@@ -16,4 +16,6 @@ Notes:
 
 2. the document of wowhead: http://www.wowhead.com/quest=10767/invasion-point-cataclysm
 
-3. there is a NPC in the quest to finish this quest and give the following ones. I think the most difficult is the second last quest. We need to control a Fel Reaver Sentinel to destory Deathforged Infernals. IF its too difficult to fix this. Could you help us to simplify this quest so that we can skip the second last quest to complete the whole quest chain. Thanks a lot for your hard working.
+3. the document of wowwiki: http://wowwiki.wikia.com/Quest:Invasion_Point:_Cataclysm_(Horde)
+
+4. there is a NPC in the quest to finish this quest and give the following ones. I think the most difficult is the second last quest. We need to control a Fel Reaver Sentinel to destory Deathforged Infernals. IF its too difficult to fix this. Could you help us to simplify this quest so that we can skip the second last quest to complete the whole quest chain. Thanks a lot for your hard working.
