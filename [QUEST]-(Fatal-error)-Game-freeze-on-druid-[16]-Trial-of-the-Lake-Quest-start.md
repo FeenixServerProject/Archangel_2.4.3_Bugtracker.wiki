@@ -13,5 +13,7 @@ when i restart, game freeze when i enter the character (game loads but freeze as
 
 so as it is now my char seems broken, although i have a feeling that when the quest fails from timer it will work again (fingers crossed xD ) 
 
+:edit: quest failed and my character is now palyable again, annoying bug though :/
+
 Please detail your character’s race, class, and items (optional): Night elf lvl 24, aquactic from already learned from trainer.
 
